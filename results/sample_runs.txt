@@ -1,0 +1,61 @@
+CS50P — sample program runs (measured 2026年07月 5日  3:51:58)
+======================================================================
+
+## pset0/faces  (echo 'Hello :) Goodbye :(')
+Hello 🙂 Goodbye 🙁
+
+## pset0/tip  ($50.00, 15%)
+How much was the meal? What percentage would you like to tip? Leave $7.50
+
+
+## pset2/coke  (25, 25)
+Amount Due: 50
+Insert Coin: Amount Due: 25
+Insert Coin: Change Owed: 0
+
+## pset3/taqueria  (Taco, Burrito, ^D)
+Item: Total: $3.00
+Item: Total: $10.50
+Item: 
+
+
+## pset4/emojize  (:thumbs_up:)
+Input: Output: 👍
+
+
+## pset4/bitcoin 2.5  (live CoinGecko price)
+$158,167.5000
+
+## pset6/pizza regular.csv
++-----------------+---------+---------+
+| Regular Pizza   | Small   | Large   |
++=================+=========+=========+
+| Cheese          | $13     | $26     |
++-----------------+---------+---------+
+| Mushroom        | $14     | $28     |
++-----------------+---------+---------+
+
+## pset6/scourgify before.csv after.csv -> after.csv
+first,last,house
+Harry,Potter,Gryffindor
+Ron,Weasley,Gryffindor
+Draco,Malfoy,Slytherin
+
+## pset8/seasons  (2001-01-01)
+Date of Birth: Thirteen million, four hundred fifteen thousand forty minutes
+
+
+## pset8/jar  (deposit 8, withdraw 3)
+🍪🍪🍪🍪🍪
+5/12
+
+## pset7/working  (9 AM to 5 PM)
+Hours: 09:00 to 17:00
+
+
+## project  (add/list/done demo)
+Added task #1: Submit CS50P
+Added task #2: Water plants
+Completed task #2
+[ ] #1 Submit CS50P <high> (due 2026-12-31)
+[x] #2 Water plants <low>

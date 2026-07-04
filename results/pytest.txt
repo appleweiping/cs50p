@@ -1,0 +1,79 @@
+CS50P — full pytest run (2026年07月 5日  3:50:28)
+Interpreter: Python 3.11.2
+======================================================================
+
+### pset5/test_twttr ###
+test_twttr.py::test_lowercase_vowels PASSED                              [ 25%]
+test_twttr.py::test_uppercase_vowels PASSED                              [ 50%]
+test_twttr.py::test_no_vowels PASSED                                     [ 75%]
+test_twttr.py::test_punctuation_and_numbers PASSED                       [100%]
+============================== 4 passed in 0.03s ==============================
+
+### pset5/test_bank ###
+test_bank.py::test_hello PASSED                                          [ 33%]
+test_bank.py::test_h_prefix PASSED                                       [ 66%]
+test_bank.py::test_other PASSED                                          [100%]
+============================== 3 passed in 0.02s ==============================
+
+### pset5/test_plates ###
+test_plates.py::test_valid_plates PASSED                                 [ 20%]
+test_plates.py::test_length PASSED                                       [ 40%]
+test_plates.py::test_start_with_two_letters PASSED                       [ 60%]
+test_plates.py::test_number_placement PASSED                             [ 80%]
+test_plates.py::test_no_punctuation PASSED                               [100%]
+============================== 5 passed in 0.02s ==============================
+
+### pset5/test_fuel ###
+test_fuel.py::test_convert_valid PASSED                                  [ 20%]
+test_fuel.py::test_convert_rounds PASSED                                 [ 40%]
+test_fuel.py::test_convert_value_error PASSED                            [ 60%]
+test_fuel.py::test_convert_zero_division PASSED                          [ 80%]
+test_fuel.py::test_gauge PASSED                                          [100%]
+============================== 5 passed in 0.02s ==============================
+
+### pset7/numb3rs ###
+test_numb3rs.py::test_valid_addresses PASSED                             [ 33%]
+test_numb3rs.py::test_out_of_range PASSED                                [ 66%]
+test_numb3rs.py::test_malformed PASSED                                   [100%]
+============================== 3 passed in 0.02s ==============================
+
+### pset7/working ###
+test_working.py::test_full_format PASSED                                 [ 20%]
+test_working.py::test_hour_only_format PASSED                            [ 40%]
+test_working.py::test_mixed_format PASSED                                [ 60%]
+test_working.py::test_invalid_format PASSED                              [ 80%]
+test_working.py::test_out_of_range PASSED                                [100%]
+============================== 5 passed in 0.02s ==============================
+
+### pset7/um ###
+test_um.py::test_single PASSED                                           [ 25%]
+test_um.py::test_not_substring PASSED                                    [ 50%]
+test_um.py::test_multiple PASSED                                         [ 75%]
+test_um.py::test_with_punctuation PASSED                                 [100%]
+============================== 4 passed in 0.02s ==============================
+
+### pset8/jar ###
+test_jar.py::test_init PASSED                                            [ 25%]
+test_jar.py::test_str PASSED                                             [ 50%]
+test_jar.py::test_deposit PASSED                                         [ 75%]
+test_jar.py::test_withdraw PASSED                                        [100%]
+============================== 4 passed in 0.02s ==============================
+
+### pset8/seasons ###
+test_seasons.py::test_minutes_lived_one_year PASSED                      [ 25%]
+test_seasons.py::test_minutes_lived_zero PASSED                          [ 50%]
+test_seasons.py::test_minutes_in_words PASSED                            [ 75%]
+test_seasons.py::test_leap_year PASSED                                   [100%]
+============================== 4 passed in 2.56s ==============================
+
+### project ###
+test_project.py::test_make_task_assigns_incrementing_ids PASSED          [ 11%]
+test_project.py::test_make_task_rejects_empty_and_bad_priority PASSED    [ 22%]
+test_project.py::test_make_task_with_due PASSED                          [ 33%]
+test_project.py::test_validate_due PASSED                                [ 44%]
+test_project.py::test_format_tasks_empty PASSED                          [ 55%]
+test_project.py::test_format_tasks_sorts_by_priority_and_status PASSED   [ 66%]
+test_project.py::test_format_tasks_pending_only PASSED                   [ 77%]
+test_project.py::test_complete_task PASSED                               [ 88%]
+test_project.py::test_remove_task PASSED                                 [100%]
+============================== 9 passed in 0.03s ==============================
