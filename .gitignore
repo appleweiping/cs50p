@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated artifacts (regenerated at runtime)
+**/tasks.json
+project/tasks.json
+pset6/shirt/after.jpg
+pset6/shirt/before.jpg
+pset6/scourgify/after.csv
+pset8/shirtificate/shirtificate.pdf
+
+# OS
+.DS_Store
+Thumbs.db
