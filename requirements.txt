@@ -1,0 +1,10 @@
+# Dependencies actually imported by the solutions in this repo.
+pytest        # unit tests (pset5, pset7, pset8, project)
+emoji         # pset4/emojize
+inflect       # pset4/adieu, pset8/seasons
+pyfiglet      # pset4/figlet
+requests      # pset4/bitcoin
+tabulate      # pset6/pizza
+Pillow        # pset6/shirt
+fpdf2         # pset8/shirtificate
+validators    # pset7/response
